@@ -19,6 +19,13 @@ def delete_task(task_number):
     else:
         print("Invailid Task Number")
 
+def update_Task(Task_number, new_Task):
+    if 1 <= Task_number <= len(tasks):
+        tasks[Task_number - 1] = new_Task
+        print("Task Updated succesfully")
+    else:
+        print("Invailid Task number")
+
 
 add_task("Learn Python")
 add_task("Use Git")
@@ -26,3 +33,5 @@ add_task("Learn GitHub")
 show_task()
 delete_task(2)
 show_task()
+update_Task(1, "Learn Git")
+show_task
