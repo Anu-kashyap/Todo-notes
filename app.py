@@ -1,0 +1,28 @@
+tasks = []
+
+def add_task(task):
+    tasks.append(task)
+    print("Task added succesfully")
+
+def show_task():
+    if len(tasks) == 0:
+        print("No Task available.")
+    else:
+        print("\nYour Todo Tasks:")
+        for index, task in enumerate(tasks, start=1):
+            print(f"{index}. {task}")
+
+def delete_task(task_number):
+    if 1 <= task_number <= len(tasks):
+        removed_tasks = tasks.pop(task_number - 1)
+        print(f"Deleted: {removed_tasks}")
+    else:
+        print("Invailid Task Number")
+
+
+add_task("Learn Python")
+add_task("Use Git")
+add_task("Learn GitHub")
+show_task()
+delete_task(2)
+show_task()
