@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Todo Notes Application
 A simple Python-based Todo Notes application.
 ## Features
@@ -18,3 +19,7 @@ A simple Python-based Todo Notes application.
    python app.py
 ## Author
 Anushk Kashyap
+=======
+# Todo-notes
+Todo-notes Assignment
+>>>>>>> origin/main
