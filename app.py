@@ -37,6 +37,13 @@ def search_task(Keyword):
     else:
         print("No matching task found.")
 
+def set_task_priority(task_number, priority):
+    if 1 <= task_number <= len(tasks):
+        print(f"Task: {tasks[task_number - 1]}")
+        print(f"Priority set to: {priority}")
+    else:
+        print("Invalid Task Number")
+
 add_task("Learn Python")
 add_task("Use Git")
 add_task("Learn GitHub")
@@ -45,4 +52,5 @@ delete_task(2)
 show_task()
 complete_tasks(5)
 search_task("Git")
+set_task_priority(2, "High")
 show_task
