@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Todo Notes Application
+ # Todo Notes Application
 A simple Python-based Todo Notes application.
 ## Features
 - Add new tasks
@@ -22,4 +21,4 @@ Anushk Kashyap
 =======
 # Todo-notes
 Todo-notes Assignment
->>>>>>> origin/main
+
