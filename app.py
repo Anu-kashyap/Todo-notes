@@ -26,6 +26,11 @@ def update_Task(Task_number, new_Task):
     else:
         print("Invailid Task number")
 
+def complete_tasks(tasks_number):
+    if 1 <= tasks_number <= len(tasks):
+        print(f"Task completed: {tasks[tasks_number - 1]}")
+    else:
+        print("Invailid Task Number")
 
 add_task("Learn Python")
 add_task("Use Git")
@@ -34,4 +39,5 @@ show_task()
 delete_task(2)
 show_task()
 update_Task(1, "Learn Git")
+complete_tasks(5)
 show_task
