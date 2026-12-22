@@ -32,6 +32,18 @@ def complete_tasks(tasks_number):
     else:
         print("Invailid Task Number")
 
+def search_task(Keyword):
+    matching_tasks = [
+        task for task in tasks
+        if Keyword.lower() in task.lower()
+    ]
+    if matching_tasks:
+        print("Matching Tasks:")
+        for task in matching_tasks:
+            print(task)
+    else:
+        print("No matching task found.")
+
 add_task("Learn Python")
 add_task("Use Git")
 add_task("Learn GitHub")
@@ -40,4 +52,5 @@ delete_task(2)
 show_task()
 update_Task(1, "Learn Git")
 complete_tasks(5)
+search_task("Git")
 show_task
